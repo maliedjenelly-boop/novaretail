@@ -6,10 +6,9 @@ st.title("NovaRetail Dashboard")
 
 # -------------------
 # 1. IMPORT
-# -------------------
-leads = pd.read_csv(r"C:\Users\malie\OneDrive\Documents\projet\leads_novaretail.csv")
-crm = pd.read_csv(r"C:\Users\malie\OneDrive\Documents\projet\crm_novaretail.csv")
-campaign = pd.read_csv(r"C:\Users\malie\OneDrive\Documents\projet\campaign_novaretail.csv")
+leads = pd.read_csv("leads_novaretail.csv")
+crm = pd.read_csv("crm_novaretail.csv")
+campaign = pd.read_csv("campaign_novaretail.csv")
 
 # -------------------
 # 2. NETTOYAGE
@@ -85,3 +84,4 @@ Nettoyage : conversion dates, suppression doublons.
 Jointure : leads + CRM.
 Calcul KPI marketing.
 """)
+
